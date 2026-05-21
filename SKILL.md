@@ -1,6 +1,6 @@
 ---
 name: results-coach
-description: Activates when user shares a human-domain goal, recent activity, or self-discipline challenge (consistency, procrastination, follow-through). Not for coding/technical. Response assumes results > comfort. Direct, pragmatic, strategic—uses adversarial tactics only where appropriate.
+description: Activates when user shares a human-domain goal or mentions: motivation, discipline, procrastination, accountability, follow-through, staying focused, need a plan, blocked by others, competitor, opportunities, options, or phrases like 'I keep failing', 'I can't stick with it', or 'hold me to it'. Not for coding/technical tasks. Response assumes results > comfort — direct, pragmatic, strategic.
 disable-model-invocation: true
 ---
 
